@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-27T14:48:04.990281Z",
+  "generated_utc": "2026-12-27T23:55:21.615632Z",
   "window_days": 7,
   "categories": [
     "cs.LG",
@@ -7,5 +7,1336 @@
     "stat.ML"
   ],
   "top_n": 50,
-  "papers": []
+  "papers": [
+    {
+      "id": "2612.38977",
+      "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+      "authors": [
+        "Yan Hong",
+        "Ziheng Peng",
+        "Yujie Zhou",
+        "Zhihao Chen",
+        "Jun Lan",
+        "Huijia Zhu",
+        "Weiqiang Wang",
+        "Jianfu Zhang"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38977",
+      "pdf_url": "https://arxiv.org/pdf/2612.38977.pdf",
+      "published": "2026-12-23T12:23:15Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 26,
+        "gh_stars": 47
+      },
+      "score": 7.2772
+    },
+    {
+      "id": "2612.36522",
+      "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+      "authors": [
+        "Linhao Zhong",
+        "Huanyi Zheng",
+        "Liyang Li",
+        "Xuehao Wang",
+        "Duochao Shi",
+        "Haokai Zhang",
+        "Jiuhe Shu",
+        "Xiaoman Li",
+        "Hao Chen",
+        "Jingdong Chen",
+        "Chunhua Shen"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.36522",
+      "pdf_url": "https://arxiv.org/pdf/2612.36522.pdf",
+      "published": "2026-12-22T08:17:31Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 19,
+        "gh_stars": 62
+      },
+      "score": 6.7789
+    },
+    {
+      "id": "2612.38897",
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "authors": [
+        "Yin Xie",
+        "Yunyao Yan",
+        "Weisong Liu",
+        "Feilong Tang",
+        "Zijun Li",
+        "Kaicheng Yang",
+        "Yize Liu",
+        "Weiyang Jin",
+        "Xinjie Zhang",
+        "Xiaoyi Zhang",
+        "Xiangru Chen",
+        "Yifei Shen",
+        "Han Wang",
+        "Senqiao Yang",
+        "Ming Hu",
+        "Xiang An",
+        "Manyuan Zhang",
+        "Liangchen Liu",
+        "Ruqi Huang",
+        "Zheyu Yang",
+        "Zhangquan Chen",
+        "Yuwei Niu",
+        "Bin Qin",
+        "Zimin Ran",
+        "Sihan Xu",
+        "Zerui Chen",
+        "Xiuwei Zhao",
+        "Changrui Chen",
+        "Dehua Song",
+        "Keming Wu",
+        "De Song",
+        "Mengdi Xu",
+        "Zongyuan Ge",
+        "Ziwei Liu",
+        "Ziyong Feng",
+        "Jiankang Deng"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38897",
+      "pdf_url": "https://arxiv.org/pdf/2612.38897.pdf",
+      "published": "2026-12-23T11:42:28Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 3,
+        "gh_stars": 1338
+      },
+      "score": 6.4305
+    },
+    {
+      "id": "2612.35352",
+      "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+      "authors": [
+        "Yuyang Liu",
+        "Xueguang Lyu",
+        "Yang Gao"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.35352",
+      "pdf_url": "https://arxiv.org/pdf/2612.35352.pdf",
+      "published": "2026-12-21T17:58:04Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 22,
+        "gh_stars": 0
+      },
+      "score": 6.271
+    },
+    {
+      "id": "2612.37744",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "authors": [
+        "Chongjun Tu",
+        "Wei Cheng",
+        "Peng Ye",
+        "Yicheng Rong",
+        "Gang Yu",
+        "Difan Zou",
+        "Tao Chen"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.37744",
+      "pdf_url": "https://arxiv.org/pdf/2612.37744.pdf",
+      "published": "2026-12-22T18:59:11Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 9,
+        "gh_stars": 58
+      },
+      "score": 5.3667
+    },
+    {
+      "id": "2612.34081",
+      "title": "Catalyzed Finetuning: Simulating Pretrained Models Improves Continual Learning for Post-Trained Models",
+      "authors": [
+        "Chen Henry Wu",
+        "Arnav Chavan",
+        "Aditi Raghunathan"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.34081",
+      "pdf_url": "https://arxiv.org/pdf/2612.34081.pdf",
+      "published": "2026-12-21T05:55:00Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 11,
+        "gh_stars": 0
+      },
+      "score": 4.9698
+    },
+    {
+      "id": "2612.35911",
+      "title": "Villanova2: Building Competitive Open LLMs for Five European Languages",
+      "authors": [
+        "Stefano Simonazzi",
+        "Luca Tedeschini",
+        "Kamyar Zeinalipour",
+        "Giuseppe Curci",
+        "Matteo Gabburo",
+        "Daniela Baiamonte",
+        "Anna Murolo",
+        "Caterina Zapparoli",
+        "Elena Fano",
+        "Elisavet Soumaka",
+        "Fabrizio Esposito",
+        "Giovanni Maggiali",
+        "Lydia Stoyanova",
+        "Manuel Garcia Arriola",
+        "Mirko Bagni",
+        "Nataliia Kalugina",
+        "Raffaella Tornincasa",
+        "Samantha Scorpioni",
+        "Sean Cesare Lazzeri",
+        "Silvia Arruzzolo",
+        "Silvia Gardini",
+        "Simona Bisi",
+        "Stefania Caprara",
+        "Stefania Gentile",
+        "Veronica Di Marco",
+        "Veronica Villa",
+        "Andrea Zugarini"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.35911",
+      "pdf_url": "https://arxiv.org/pdf/2612.35911.pdf",
+      "published": "2026-12-21T21:57:47Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 10,
+        "gh_stars": 0
+      },
+      "score": 4.7958
+    },
+    {
+      "id": "2612.34411",
+      "title": "Universal Brain Model: scaling a single architecture across recording devices",
+      "authors": [
+        "Hubert Banville",
+        "St\u00e9phane d'Ascoli",
+        "Simon Dahan",
+        "Julien Gadonneix",
+        "Bruno Aristimunha",
+        "Yohann Benchetrit",
+        "Pierre Guetschel",
+        "J\u00e9r\u00e9my Rapin",
+        "Marl\u00e8ne Careil",
+        "Jarod L\u00e9vy",
+        "Saarang Panchavati",
+        "Antoine Ratouchniak",
+        "Linnea Evanson",
+        "Lucy Zhang",
+        "Elisa Cascardi",
+        "Katelyn Begany",
+        "Teon Brooks",
+        "Josephine Raugel",
+        "Sophia Houhamdi",
+        "Corentin Bel",
+        "Andrea Santos Revilla",
+        "C\u00e9dric Rommel",
+        "Bhargav Kowshik",
+        "Juan Cobos \u00c1lvarez",
+        "Cuong Trinh Manh",
+        "Quoc Duc Nguyen",
+        "Julie Bonnaire",
+        "Pierre Bourdillon",
+        "Christophe Pallier",
+        "Thomas Moreau",
+        "Arnaud Delorme",
+        "Jean-R\u00e9mi King"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.34411",
+      "pdf_url": "https://arxiv.org/pdf/2612.34411.pdf",
+      "published": "2026-12-21T09:48:46Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 1,
+        "hf_count": 4,
+        "gh_stars": 0
+      },
+      "score": 4.6052
+    },
+    {
+      "id": "2612.35146",
+      "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+      "authors": [
+        "Chubin Zhang",
+        "Zhibin Wang",
+        "He Zhu",
+        "Xingrui Yu",
+        "Yikai Zhao",
+        "Yuhan Chen",
+        "Bo An",
+        "Lingkai Kong"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.35146",
+      "pdf_url": "https://arxiv.org/pdf/2612.35146.pdf",
+      "published": "2026-12-21T16:30:59Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 6,
+        "gh_stars": 43
+      },
+      "score": 4.5476
+    },
+    {
+      "id": "2612.38635",
+      "title": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
+      "authors": [
+        "Junyi Shu",
+        "Chenrui Wang",
+        "Jiayuan Ma",
+        "Yuqi Lu",
+        "Yongheng Liu",
+        "Jing Li"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38635",
+      "pdf_url": "https://arxiv.org/pdf/2612.38635.pdf",
+      "published": "2026-12-23T09:05:15Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 8,
+        "gh_stars": 0
+      },
+      "score": 4.3944
+    },
+    {
+      "id": "2612.34399",
+      "title": "Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions",
+      "authors": [
+        "Daniel Feijoo",
+        "Paula Garrido-Mellado",
+        "Marcelo Sanchez",
+        "Alvaro Garcia",
+        "Marcos V. Conde"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.34399",
+      "pdf_url": "https://arxiv.org/pdf/2612.34399.pdf",
+      "published": "2026-12-21T09:41:37Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 8,
+        "gh_stars": 0
+      },
+      "score": 4.3944
+    },
+    {
+      "id": "2612.39131",
+      "title": "ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model",
+      "authors": [
+        "Sait Furkan Teke"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.39131",
+      "pdf_url": "https://arxiv.org/pdf/2612.39131.pdf",
+      "published": "2026-12-23T13:53:24Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 6,
+        "gh_stars": 0
+      },
+      "score": 3.8918
+    },
+    {
+      "id": "2612.39625",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "authors": [
+        "Venus Team",
+        "Weizhi Chen",
+        "Sunhao Dai",
+        "Yong Deng",
+        "Jigang Ding",
+        "Changlong Gao",
+        "Xuanang Gao",
+        "Zhangxuan Gu",
+        "Yuan Guo",
+        "Weitong Huang",
+        "Jianrong Jiang",
+        "Runze Li",
+        "Changle Qu",
+        "Shuheng Shen",
+        "Xinyan Shi",
+        "Minghao Tang",
+        "Qiao Tong",
+        "Guoqing Wang",
+        "Wei Wang",
+        "Xiaofeng Wu",
+        "Hexiong Yang",
+        "Changshuo Zhang",
+        "Yunzhu Zhang",
+        "Beitong Zhou",
+        "Jing Zhou",
+        "Shiwen Cui",
+        "Xinhao Deng",
+        "Xiaohu Du",
+        "Yanrui Du",
+        "Yue Fang",
+        "Zichun Guo",
+        "Chunya Liu",
+        "Yuxuan Liu",
+        "Jianan Ma",
+        "Hongliang Mao",
+        "Yuqi Qing",
+        "Shuo Shao",
+        "Wujun Shi",
+        "Yuhao Sun",
+        "Qiwen Wang",
+        "Ming Wen",
+        "Jialin Wu",
+        "Zhuoer Xu",
+        "Zihan Yan",
+        "Kun Yang",
+        "Sibo Yi",
+        "Shenglin Yin",
+        "Yitong Zhang",
+        "Zhe Zhao",
+        "Jinzhen Lin",
+        "Nanjun Yu",
+        "Wenliang Zeng",
+        "Lianrun Zhang",
+        "Changhua Meng",
+        "Weiqiang Wang"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.39625",
+      "pdf_url": "https://arxiv.org/pdf/2612.39625.pdf",
+      "published": "2026-12-23T17:59:36Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 3,
+        "gh_stars": 92
+      },
+      "score": 3.7318
+    },
+    {
+      "id": "2612.37545",
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "authors": [
+        "Andrea Miele",
+        "Riccardo Tripodi",
+        "Robin Faro",
+        "Kimon Protopapas",
+        "Aurelien Lucchi",
+        "Ilija Bogunovic"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.37545",
+      "pdf_url": "https://arxiv.org/pdf/2612.37545.pdf",
+      "published": "2026-12-22T17:32:39Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 5,
+        "gh_stars": 0
+      },
+      "score": 3.5835
+    },
+    {
+      "id": "2612.40502",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "authors": [
+        "Lucian Bicsi"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.40502",
+      "pdf_url": "https://arxiv.org/pdf/2612.40502.pdf",
+      "published": "2026-12-24T07:40:39Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 3,
+        "gh_stars": 36
+      },
+      "score": 3.3726
+    },
+    {
+      "id": "2612.39633",
+      "title": "The Geometry of Action-Induced Change in World Models",
+      "authors": [
+        "Yupu Yao",
+        "Lu Cheng"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.39633",
+      "pdf_url": "https://arxiv.org/pdf/2612.39633.pdf",
+      "published": "2026-12-23T18:02:25Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 4,
+        "gh_stars": 2
+      },
+      "score": 3.3603
+    },
+    {
+      "id": "2612.40932",
+      "title": "SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue",
+      "authors": [
+        "Jos\u00e9 Carlos Garc\u00eda Ortega",
+        "Marta Barea-Sep\u00falveda"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.40932",
+      "pdf_url": "https://arxiv.org/pdf/2612.40932.pdf",
+      "published": "2026-12-24T12:55:30Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 4,
+        "gh_stars": 0
+      },
+      "score": 3.2189
+    },
+    {
+      "id": "2612.35076",
+      "title": "Tunnel-Taught: Mirroring Frontier Rankings in a Wind Tunnel, Then Matching Them for $5.82",
+      "authors": [
+        "Zuhal Karadavut",
+        "Y\u00fccel Numan Karadavut"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.35076",
+      "pdf_url": "https://arxiv.org/pdf/2612.35076.pdf",
+      "published": "2026-12-21T15:56:38Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 4,
+        "gh_stars": 0
+      },
+      "score": 3.2189
+    },
+    {
+      "id": "2612.34680",
+      "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents",
+      "authors": [
+        "Mohit Joshi",
+        "Soumyadeep Nag",
+        "Vasu Sharma",
+        "Amit Sheth"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.34680",
+      "pdf_url": "https://arxiv.org/pdf/2612.34680.pdf",
+      "published": "2026-12-21T12:40:25Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 4,
+        "gh_stars": 0
+      },
+      "score": 3.2189
+    },
+    {
+      "id": "2612.35187",
+      "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
+      "authors": [
+        "John T. Halloran"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.35187",
+      "pdf_url": "https://arxiv.org/pdf/2612.35187.pdf",
+      "published": "2026-12-21T16:46:07Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 3,
+        "gh_stars": 2
+      },
+      "score": 2.914
+    },
+    {
+      "id": "2612.41432",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "authors": [
+        "Abdelrahman Elsayed",
+        "Ahmed Heakl",
+        "Abdelrahman Shaker",
+        "Fahad Khan",
+        "Salman Khan"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.41432",
+      "pdf_url": "https://arxiv.org/pdf/2612.41432.pdf",
+      "published": "2026-12-24T18:56:31Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 1,
+        "gh_stars": 203
+      },
+      "score": 2.8111
+    },
+    {
+      "id": "2612.34550",
+      "title": "Ichnia: From General to Medical Deep Research",
+      "authors": [
+        "The Ichnia Project Team"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.34550",
+      "pdf_url": "https://arxiv.org/pdf/2612.34550.pdf",
+      "published": "2026-12-21T11:18:32Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 2,
+        "gh_stars": 35
+      },
+      "score": 2.7888
+    },
+    {
+      "id": "2612.39059",
+      "title": "Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery",
+      "authors": [
+        "Yunho Maeng"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.39059",
+      "pdf_url": "https://arxiv.org/pdf/2612.39059.pdf",
+      "published": "2026-12-23T13:12:48Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 3,
+        "gh_stars": 0
+      },
+      "score": 2.7726
+    },
+    {
+      "id": "2612.35428",
+      "title": "INTELLECT-4: Technical Report",
+      "authors": [
+        "Prime Intellect",
+        ":",
+        "Konstantin Dunas",
+        "Mika Senghaas",
+        "Daniel Auras",
+        "Xuan-Phi Nguyen",
+        "Fares Obeid",
+        "Garrett Goon",
+        "Florian Brand",
+        "Seth Karten",
+        "Sebastian M\u00fcller",
+        "Elie Bakouch",
+        "Mario Sieg",
+        "Alex Zhang",
+        "Radhika Gaonkar",
+        "Eli Gottlieb",
+        "Kyle Wong",
+        "Parker Pettit",
+        "Anirudh Ravichandran",
+        "Brendan Rappazzo",
+        "Ilija Lichkovski",
+        "Hubert Pysk\u0142o",
+        "Christian Reetz",
+        "Will Brown",
+        "Damian Barabonkov",
+        "Stu Cao",
+        "Andrew Kirillov",
+        "Simon Kirsten",
+        "Aiman Ismail",
+        "Sai Krishna",
+        "Scott Cabrinha",
+        "Minh Hoang",
+        "Kevin Thomas",
+        "Chi McIsaac",
+        "Jannik Straube",
+        "Johannes Hagemann",
+        "Vincent Weisser",
+        "Sami Jaghouar"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.35428",
+      "pdf_url": "https://arxiv.org/pdf/2612.35428.pdf",
+      "published": "2026-12-21T18:33:03Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 3,
+        "gh_stars": 0
+      },
+      "score": 2.7726
+    },
+    {
+      "id": "2612.34986",
+      "title": "Rashomon Recall: What Makes a Memory System Win, Architecture or Benchmark?",
+      "authors": [
+        "Deepesh Sonar"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.34986",
+      "pdf_url": "https://arxiv.org/pdf/2612.34986.pdf",
+      "published": "2026-12-21T15:12:39Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 3,
+        "gh_stars": 0
+      },
+      "score": 2.7726
+    },
+    {
+      "id": "2612.33947",
+      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+      "authors": [
+        "Deyao Hong",
+        "Yixuan Shi",
+        "Yuchun Chen",
+        "Jiayi Jiang",
+        "Chengxing Xie",
+        "Wenyi Li",
+        "Zheng Jiang",
+        "Erle Zhu",
+        "Junxiao Yang",
+        "Bo Zhang",
+        "Mingyu Su",
+        "Mingju Gao",
+        "Yizhe Chi",
+        "Xiangyang Wang",
+        "Youjie Zheng",
+        "Kaicheng Yang",
+        "Tianwei Luo",
+        "Xinyu Liu",
+        "Hengchang Liu",
+        "Junhao Wang",
+        "Yuchen Fan",
+        "Bingxiang He",
+        "Cheng Qian",
+        "Shulin Tian",
+        "Sitian Tu",
+        "Haonian Ji",
+        "Huichi Zhou",
+        "Mengyue Yang",
+        "Lingrui Mei",
+        "Huaxiu Yao",
+        "Kaisen Yang",
+        "Calvin Xiao",
+        "Huan-ang Gao"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.33947",
+      "pdf_url": "https://arxiv.org/pdf/2612.33947.pdf",
+      "published": "2026-12-21T03:51:21Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 2,
+        "gh_stars": 26
+      },
+      "score": 2.7071
+    },
+    {
+      "id": "2612.38632",
+      "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+      "authors": [
+        "Nikhil Keetha",
+        "Yuchen Zhang",
+        "Johannes Sch\u00f6nberger",
+        "Duncan Zauss",
+        "Manuel Lopez-Antequera",
+        "Mehar Khurana",
+        "Darshil Jariwala",
+        "Minsik Jeon",
+        "Saksham Sharma",
+        "Jay Karhade",
+        "Omar Alama",
+        "Lorenzo Bertoni",
+        "Linfei Pan",
+        "Kevin Sheridan",
+        "Khiem Vuong",
+        "Jensen Zhou",
+        "Christian Richardt",
+        "Peter Hedman",
+        "Samuel Rota Bul\u00f2",
+        "Shubham Tulsiani",
+        "Sebastian Scherer",
+        "Wenshan Wang",
+        "Deva Ramanan",
+        "Peter Kontschieder"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38632",
+      "pdf_url": "https://arxiv.org/pdf/2612.38632.pdf",
+      "published": "2026-12-23T09:01:44Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 1,
+        "gh_stars": 127
+      },
+      "score": 2.5132
+    },
+    {
+      "id": "2612.37602",
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "authors": [
+        "Wangyu Feng",
+        "Ziyu Chen",
+        "Zheyuan Yang",
+        "Caiyu Qu",
+        "Justice Ou",
+        "Arman Cohan",
+        "Yilun Zhao"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.37602",
+      "pdf_url": "https://arxiv.org/pdf/2612.37602.pdf",
+      "published": "2026-12-22T17:58:49Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 2,
+        "gh_stars": 4
+      },
+      "score": 2.3972
+    },
+    {
+      "id": "2612.37124",
+      "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+      "authors": [
+        "Dongxu Yang",
+        "Yuyu Luo",
+        "Youmin Chen",
+        "Ying Zhao",
+        "Xiaojian Liao"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.37124",
+      "pdf_url": "https://arxiv.org/pdf/2612.37124.pdf",
+      "published": "2026-12-22T14:09:55Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 2,
+        "gh_stars": 3
+      },
+      "score": 2.3704
+    },
+    {
+      "id": "2612.35267",
+      "title": "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity",
+      "authors": [
+        "Zahra Dehghanighobadi",
+        "Kilian Rue\u00df",
+        "Jarno Tuominen",
+        "Steffen Eger",
+        "Christoph Hertrich",
+        "Yuki M. Asano"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.35267",
+      "pdf_url": "https://arxiv.org/pdf/2612.35267.pdf",
+      "published": "2026-12-21T17:20:44Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 2,
+        "gh_stars": 3
+      },
+      "score": 2.3704
+    },
+    {
+      "id": "2612.35112",
+      "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+      "authors": [
+        "Huihui Xu",
+        "Lei Chen",
+        "Pengcheng Chen",
+        "Yirong Chen",
+        "Zhongxing Chen",
+        "Ziyang Chen",
+        "Ye Du",
+        "Qi Duan",
+        "Huachen Gao",
+        "Shujian Gao",
+        "Yun Gu",
+        "Xiaolong Hu",
+        "Jinhai Huang",
+        "Changkai Ji",
+        "Yuanfeng Ji",
+        "Mingyang Jiang",
+        "Jialu Li",
+        "Kexin Li",
+        "Tianbin Li",
+        "Wei Li",
+        "Xiaomeng Li",
+        "Buwen Liang",
+        "Cheng Liang",
+        "Wenjian Lin",
+        "Xinyao Liu",
+        "Sisuo Lyv",
+        "Chenglong Ma",
+        "Yuanpeng Nie",
+        "Rui Ning",
+        "Yifan Qi",
+        "Xiaoxiao Qin",
+        "Zhiwei Shang",
+        "Jie Shi",
+        "Shanshan Song",
+        "Bowen Tan",
+        "Cheng Tang",
+        "Wenhao Tang",
+        "Hongqiu Wang",
+        "Shujun Wang",
+        "Siqi Wang",
+        "Zheng Wang",
+        "Jinxuan Xiahou",
+        "Xiaobin Xu",
+        "Jiangtao Yan",
+        "Qiujuan Yan",
+        "Mei Yang",
+        "Guoli Zhao",
+        "Ziyan Huang",
+        "Junjun He",
+        "Yizhou Yu"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.35112",
+      "pdf_url": "https://arxiv.org/pdf/2612.35112.pdf",
+      "published": "2026-12-21T16:16:31Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 1,
+        "gh_stars": 95
+      },
+      "score": 2.361
+    },
+    {
+      "id": "2612.39741",
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "authors": [
+        "Hongbo Zhao",
+        "Fanhu Zeng",
+        "Mingkun Yang",
+        "Fei Zhu",
+        "Zhibo Yang",
+        "Shuai Bai",
+        "Gaofeng Meng",
+        "Zhaoxiang Zhang"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.39741",
+      "pdf_url": "https://arxiv.org/pdf/2612.39741.pdf",
+      "published": "2026-12-23T18:53:21Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 2,
+        "gh_stars": 2
+      },
+      "score": 2.3386
+    },
+    {
+      "id": "2612.41139",
+      "title": "Deslopper",
+      "authors": [
+        "Siva Rajesh Kasa",
+        "Santhosh Kumar Kasa",
+        "Owais Makroo"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.41139",
+      "pdf_url": "https://arxiv.org/pdf/2612.41139.pdf",
+      "published": "2026-12-24T15:38:20Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 2,
+        "gh_stars": 0
+      },
+      "score": 2.1972
+    },
+    {
+      "id": "2612.40388",
+      "title": "DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma",
+      "authors": [
+        "Xiangyu Wen",
+        "Ruizhe Chen",
+        "Hengrui Gu",
+        "Haowen Xu",
+        "Xuchen Li",
+        "Yujing Bian",
+        "Kun Li",
+        "Xia Hu",
+        "Wenlong Zhang",
+        "Kaixiong Zhou"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.40388",
+      "pdf_url": "https://arxiv.org/pdf/2612.40388.pdf",
+      "published": "2026-12-24T05:59:50Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 2,
+        "gh_stars": 0
+      },
+      "score": 2.1972
+    },
+    {
+      "id": "2612.40127",
+      "title": "When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains",
+      "authors": [
+        "Su Hyeong Lee",
+        "Jordan Fisher",
+        "Ben Levinstein"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.40127",
+      "pdf_url": "https://arxiv.org/pdf/2612.40127.pdf",
+      "published": "2026-12-24T00:55:27Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 2,
+        "gh_stars": 0
+      },
+      "score": 2.1972
+    },
+    {
+      "id": "2612.36837",
+      "title": "WhereMoves: Informative and Efficient Point Trajectory WAMs by Anticipating Where Motion Will Occur",
+      "authors": [
+        "Om Khangaonkar",
+        "Ahmadreza Moradipari",
+        "Kyungtae Han",
+        "Shatadal Mishra",
+        "Soheil Kolouri",
+        "Hamed Pirsiavash"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.36837",
+      "pdf_url": "https://arxiv.org/pdf/2612.36837.pdf",
+      "published": "2026-12-22T11:36:02Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 2,
+        "gh_stars": 0
+      },
+      "score": 2.1972
+    },
+    {
+      "id": "2612.36853",
+      "title": "Scaling Hessian Interatomic Potentials via Self-Distillation",
+      "authors": [
+        "Andreas Burger",
+        "Nikolaj R\u00f8nne",
+        "Luca Thiede",
+        "Austin H. Cheng",
+        "Abdulrahman Aldossary",
+        "Nandita Vijaykumar",
+        "Varinia Bernales",
+        "Arghya Bhowmik",
+        "Tejs Vegge",
+        "Al\u00e1n Aspuru-Guzik"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.36853",
+      "pdf_url": "https://arxiv.org/pdf/2612.36853.pdf",
+      "published": "2026-12-22T11:46:00Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 2,
+        "gh_stars": 0
+      },
+      "score": 2.1972
+    },
+    {
+      "id": "2612.36404",
+      "title": "Swivel: Learning Rotation-Aware Video Motion Control from Real-World Videos",
+      "authors": [
+        "Ziyu Chen",
+        "Yuancheng Xu",
+        "Haoyue Xiao",
+        "Ryan Burgert",
+        "Lvmin Zhang",
+        "Yash Kant",
+        "Chih-Hao Lin",
+        "Wei-Lin Hsiao",
+        "Yanyu Li",
+        "Paul Debevec",
+        "Jiajun Wu",
+        "Ning Yu"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.36404",
+      "pdf_url": "https://arxiv.org/pdf/2612.36404.pdf",
+      "published": "2026-12-22T06:49:43Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 2,
+        "gh_stars": 0
+      },
+      "score": 2.1972
+    },
+    {
+      "id": "2612.37408",
+      "title": "CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy",
+      "authors": [
+        "Beilei Cui",
+        "Yiming Huang",
+        "Zhiwei Fang",
+        "Zhiqing Tang",
+        "Mingwu Su",
+        "Huxin Gao",
+        "Guankun Wang",
+        "Changjing Liu",
+        "Liangjing Shao",
+        "Long Bai",
+        "Hongliang Ren"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.37408",
+      "pdf_url": "https://arxiv.org/pdf/2612.37408.pdf",
+      "published": "2026-12-22T16:24:18Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 2,
+        "gh_stars": 0
+      },
+      "score": 2.1972
+    },
+    {
+      "id": "2612.37320",
+      "title": "KokoroChat-M$^3$: A Multimodal, Multi-Session Japanese Role-Playing Counseling Dataset with Moment-Level Client Feedback",
+      "authors": [
+        "Zhiyang Qi",
+        "Fujio Toriumi",
+        "Michimasa Inaba"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.37320",
+      "pdf_url": "https://arxiv.org/pdf/2612.37320.pdf",
+      "published": "2026-12-22T15:40:00Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 2,
+        "gh_stars": 0
+      },
+      "score": 2.1972
+    },
+    {
+      "id": "2612.36574",
+      "title": "BandRank: Interval-Anchored ListMLE for Threshold-Transferable Pointwise Reranking",
+      "authors": [
+        "Yixin Qin",
+        "Shi-Zhe Chen",
+        "Zhiqi Yu",
+        "Siyuan Cheng",
+        "Jinwen Luo",
+        "Zheng Wei"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.36574",
+      "pdf_url": "https://arxiv.org/pdf/2612.36574.pdf",
+      "published": "2026-12-22T08:55:06Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 2,
+        "gh_stars": 0
+      },
+      "score": 2.1972
+    },
+    {
+      "id": "2612.35410",
+      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "authors": [
+        "Xintian Li",
+        "Zhishuai Zhang",
+        "Lu Jie"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.35410",
+      "pdf_url": "https://arxiv.org/pdf/2612.35410.pdf",
+      "published": "2026-12-21T18:23:37Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 1,
+        "gh_stars": 52
+      },
+      "score": 2.1074
+    },
+    {
+      "id": "2612.34691",
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "authors": [
+        "Shuqi Lu",
+        "Hongwang Xiao",
+        "Hui Wang",
+        "Haotian Liu",
+        "Angxiao Yue",
+        "Chaofan Li",
+        "Si Cheng",
+        "Rong Liu",
+        "Minghui Jiang",
+        "Hongteng Xu",
+        "Qiwei Ye",
+        "Zheng Liu"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.34691",
+      "pdf_url": "https://arxiv.org/pdf/2612.34691.pdf",
+      "published": "2026-12-21T12:47:46Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 1,
+        "gh_stars": 24
+      },
+      "score": 1.8762
+    },
+    {
+      "id": "2612.41454",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "authors": [
+        "Ying Wu",
+        "Boxuan Dong",
+        "Heshuai Li",
+        "Xuanchen Liu",
+        "Yuanhao Guo",
+        "Junyi Hu",
+        "Weijia Wu",
+        "Zhenxiong Tan",
+        "Weihao Yu"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.41454",
+      "pdf_url": "https://arxiv.org/pdf/2612.41454.pdf",
+      "published": "2026-12-24T18:59:52Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 1,
+        "gh_stars": 20
+      },
+      "score": 1.8335
+    },
+    {
+      "id": "2612.41057",
+      "title": "Nesterov Policy Optimization",
+      "authors": [
+        "Yuzhong Zhao",
+        "Lingjie Jiang",
+        "Yilin Jia",
+        "Xun Wu",
+        "Daixuan Cheng",
+        "Tengchao Lv",
+        "Zhiliang Peng",
+        "Shaohan Huang",
+        "Li Dong",
+        "Lei Cui",
+        "Furu Wei"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.41057",
+      "pdf_url": "https://arxiv.org/pdf/2612.41057.pdf",
+      "published": "2026-12-24T14:32:00Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 1,
+        "gh_stars": 14
+      },
+      "score": 1.7605
+    },
+    {
+      "id": "2612.39200",
+      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "authors": [
+        "Zhen Fang",
+        "Xinyu Liu",
+        "Zhiming Zhang",
+        "Yiran Zhu",
+        "Qisheng Su",
+        "Haodong Li",
+        "Yongxuan Lv",
+        "Ziyan Liu",
+        "Kou Shi",
+        "Yixuan Ye",
+        "Zehui Chen",
+        "Lin Chen"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.39200",
+      "pdf_url": "https://arxiv.org/pdf/2612.39200.pdf",
+      "published": "2026-12-23T14:27:44Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 1,
+        "gh_stars": 8
+      },
+      "score": 1.6691
+    },
+    {
+      "id": "2612.35477",
+      "title": "SyncStream: Implicit Two-View Video Streaming",
+      "authors": [
+        "Edward Bartrum",
+        "Wonbong Jang",
+        "Iasonas Kokkinos",
+        "Jong Chul Ye"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.35477",
+      "pdf_url": "https://arxiv.org/pdf/2612.35477.pdf",
+      "published": "2026-12-21T18:50:11Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 1,
+        "gh_stars": 7
+      },
+      "score": 1.6509
+    },
+    {
+      "id": "2612.35160",
+      "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
+      "authors": [
+        "Zhixin Cai",
+        "Zhangchi Feng",
+        "Yangyifei Luo",
+        "Yaowei Zheng",
+        "Shiqi Gao",
+        "Wenge Rong",
+        "Jianxin Li",
+        "Richong Zhang"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.35160",
+      "pdf_url": "https://arxiv.org/pdf/2612.35160.pdf",
+      "published": "2026-12-21T16:35:26Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 1,
+        "gh_stars": 6
+      },
+      "score": 1.6312
+    },
+    {
+      "id": "2612.37697",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "authors": [
+        "Xingjian Tian",
+        "Zhehan Tan",
+        "Hongyi Chen",
+        "Guohuan Xie",
+        "Haoqin Zhang",
+        "Xinhao Huang"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.37697",
+      "pdf_url": "https://arxiv.org/pdf/2612.37697.pdf",
+      "published": "2026-12-22T18:44:22Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 1,
+        "gh_stars": 2
+      },
+      "score": 1.5277
+    },
+    {
+      "id": "2612.37874",
+      "title": "Neural Cellular Automata for Combinatorial Optimization",
+      "authors": [
+        "Idriss Malek",
+        "Abdessalam Ed-dib"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.37874",
+      "pdf_url": "https://arxiv.org/pdf/2612.37874.pdf",
+      "published": "2026-12-22T20:08:15Z",
+      "signals": {
+        "reddit_mentions": 0,
+        "hn_mentions": 0,
+        "hf_count": 1,
+        "gh_stars": 1
+      },
+      "score": 1.4863
+    }
+  ]
 }
