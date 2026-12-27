@@ -263,7 +263,7 @@ def hf_signals_precise(abs_url: str, max_models: int | None = None, max_datasets
     m_count = 0
     m_downloads = 0
     with _sema_bsky:
-        for i, m in enumerate(api.list_models(filter=[f"arxiv:{arxiv_id}"], sort="downloads", direction=-1)):
+        for i, m in enumerate(api.list_models(filter=[f"arxiv:{arxiv_id}"])):
             m_count += 1
             m_downloads += int(getattr(m, "downloads", 0) or 0)
             if max_models and i + 1 >= max_models:
@@ -272,7 +272,7 @@ def hf_signals_precise(abs_url: str, max_models: int | None = None, max_datasets
         # Datasets citing the paper
         d_count = 0
         d_downloads = 0
-        for i, d in enumerate(api.list_datasets(filter=[f"arxiv:{arxiv_id}"], sort="downloads", direction=-1)):
+        for i, d in enumerate(api.list_datasets(filter=[f"arxiv:{arxiv_id}"])):
             d_count += 1
             d_downloads += int(getattr(d, "downloads", 0) or 0)
             if max_datasets and i + 1 >= max_datasets:
@@ -315,10 +315,20 @@ def score_one(paper: Dict[str, Any], token: Optional[str]) -> Dict[str, Any]:
         fut_hf   = local_pool.submit(hf_signals_precise, abs_url)
         fut_stars = local_pool.submit(hf_paper_github_stars, paper["id"])
 
-        reddit_mentions = fut_reddit.result()
-        hn_mentions     = fut_hn.result()
-        hf_signals   = fut_hf.result()
-        gh_stars       = fut_stars.result().get("github_stars", 0)
+        # One failing provider should not drop the paper: fall back to zero.
+        def safe(fut, default, name):
+            try:
+                return fut.result()
+            except Exception as ex:
+                print(f"[warn] {name} failed for {paper['id']}: {ex}")
+                return default
+
+        hf_default = {"hf_model_count": 0, "hf_model_downloads": 0,
+                      "hf_dataset_count": 0, "hf_dataset_downloads": 0}
+        reddit_mentions = safe(fut_reddit, 0, "reddit")
+        hn_mentions     = safe(fut_hn, 0, "hn")
+        hf_signals      = safe(fut_hf, hf_default, "hf")
+        gh_stars        = safe(fut_stars, {}, "hf_stars").get("github_stars", 0)
 
     score = (
         W_REDDIT * log1p(reddit_mentions) +
@@ -394,6 +404,10 @@ def build():
                     tqdm.write(f"[error] scoring {p['id']}: {ex}")
                 finally:
                     pbar.update(1)
+
+    if filtered and not rows:
+        # Don't overwrite the feed with an empty list; fail the Action so it's visible.
+        raise SystemExit(f"[fatal] all {len(filtered)} papers failed to score; not writing {OUT_PATH}")
 
     rows.sort(key=lambda x: x["score"], reverse=True)
     top = rows[:TOP_N]
