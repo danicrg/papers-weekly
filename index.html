@@ -123,29 +123,41 @@
 <body>
   <div class="container">
     <h1>ML Papers Weekly</h1>
-    <p class="subtitle">ML Papers published in the last 7 days ranked by Reddit, Hacker News, HuggingFace and GitHub Stars.<br>Updated Daily.</p> 
+    <p class="subtitle">ML papers from the last 7 days, ranked by Hugging Face upvotes, Hacker News, Reddit, Bluesky, linked HF repos and GitHub stars.<br><span id="updated">Updated daily.</span></p> 
     <div id="list">Loading…</div>
   </div>
   <script>
+    const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    const badge = (label, href) => href
+      ? `<a class="badge" href="${esc(href)}" target="_blank" rel="noopener">${label}</a>`
+      : `<span class="badge">${label}</span>`;
     fetch("./public/generated/weekly.json")
       .then(r => r.json())
       .then(d => {
         const el = document.getElementById('list');
         el.innerHTML = "";
-        d.papers.forEach((p,i) => {
+        if (d.generated_utc) {
+          document.getElementById('updated').textContent =
+            `Updated ${new Date(d.generated_utc).toLocaleString()} · ${d.candidates ?? "?"} papers considered`;
+        }
+        d.papers.forEach((p, i) => {
+          const s = p.signals || {}, L = p.links || {};
+          const hfRepos = (s.hf_models || 0) + (s.hf_datasets || 0) + (s.hf_spaces || 0);
+          const b = [];
+          if (s.hf_upvotes) b.push(badge(`HF ▲ ${s.hf_upvotes}`, L.hf));
+          if (s.hn_points || s.hn_comments) b.push(badge(`HN ${s.hn_points} pts · ${s.hn_comments} comments`, L.hn));
+          if (s.reddit_score || s.reddit_comments) b.push(badge(`Reddit ${s.reddit_score} · ${s.reddit_comments} comments`, L.reddit));
+          if (s.bsky_engagement) b.push(badge(`Bluesky ${s.bsky_engagement}`));
+          if (hfRepos) b.push(badge(`HF repos ${hfRepos}`, `https://huggingface.co/papers/${p.id}`));
+          if (s.gh_stars) b.push(badge(`GH ⭐ ${s.gh_stars}`, L.github));
+          b.push(badge("PDF", p.pdf_url));
           const div = document.createElement('div');
           div.className = 'paper';
           div.innerHTML = `
-            <div class="rank">#${i+1} · Score ${p.score}</div>
-            <h3><a href="${p.abs_url}" target="_blank" rel="noopener">${p.title}</a></h3>
-            <div class="authors">${(p.authors||[]).join(", ")}</div>
-            <div class="badges">
-              <span class="badge">Reddit ${p.signals.reddit_mentions}</span>
-              <span class="badge">HN ${p.signals.hn_mentions}</span>
-              <span class="badge">HF ${p.signals.hf_count}</span>
-              <span class="badge">GH ⭐ ${p.signals.gh_stars}</span>
-              <a class="badge" href="${p.pdf_url}" target="_blank" rel="noopener">PDF</a>
-            </div>`;
+            <div class="rank">#${i+1} · Score ${p.score.toFixed(2)}</div>
+            <h3><a href="${esc(p.abs_url)}" target="_blank" rel="noopener">${esc(p.title)}</a></h3>
+            <div class="authors">${esc((p.authors || []).slice(0, 8).join(", "))}${(p.authors || []).length > 8 ? " et al." : ""}</div>
+            <div class="badges">${b.join("")}</div>`;
           el.appendChild(div);
         });
       })

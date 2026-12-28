@@ -1,5 +1,4 @@
-requests
-feedparser
-python-dotenv
-tqdm
-huggingface_hub
+requests>=2.31
+feedparser>=6
+python-dotenv>=1
+tqdm>=4
