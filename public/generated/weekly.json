@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28T02:29:33.577588Z",
+  "generated_utc": "2026-12-28T18:17:30.569660Z",
   "window_days": 7,
   "categories": [
     "cs.LG",
@@ -7,7 +7,7 @@
     "stat.ML"
   ],
   "top_n": 50,
-  "candidates": 1534,
+  "candidates": 1187,
   "sources": {
     "hf": true,
     "hn": true,
@@ -133,11 +133,11 @@
       "pdf_url": "https://arxiv.org/pdf/2612.41291",
       "published": "2026-12-24T17:24:14Z",
       "signals": {
-        "hf_upvotes": 230,
+        "hf_upvotes": 240,
         "hf_models": 0,
         "hf_datasets": 0,
         "hf_spaces": 2,
-        "gh_stars": 37,
+        "gh_stars": 44,
         "hn_points": 0,
         "hn_comments": 0,
         "hn_stories": 0,
@@ -152,7 +152,7 @@
         "hf": "https://huggingface.co/papers/2612.41291",
         "github": "https://github.com/suyoumo/3DGameAgentBench"
       },
-      "score": 4.3629
+      "score": 4.4278
     },
     {
       "id": "2612.37536",
@@ -173,7 +173,7 @@
       "pdf_url": "https://arxiv.org/pdf/2612.37536",
       "published": "2026-12-22T17:26:59Z",
       "signals": {
-        "hf_upvotes": 218,
+        "hf_upvotes": 224,
         "hf_models": 0,
         "hf_datasets": 0,
         "hf_spaces": 2,
@@ -192,108 +192,7 @@
         "hf": "https://huggingface.co/papers/2612.37536",
         "hn": "https://news.ycombinator.com/item?id=51036927"
       },
-      "score": 4.1443
-    },
-    {
-      "id": "2612.34628",
-      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-      "authors": [
-        "Xinglang Zhang",
-        "Hang Li",
-        "Donglin Bai",
-        "Yiqiu Guo",
-        "Xueting Han",
-        "Jing Bai"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.34628",
-      "pdf_url": "https://arxiv.org/pdf/2612.34628",
-      "published": "2026-12-21T12:11:29Z",
-      "signals": {
-        "hf_upvotes": 204,
-        "hf_models": 0,
-        "hf_datasets": 0,
-        "hf_spaces": 1,
-        "gh_stars": 0,
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hn_stories": 0,
-        "hn_mentions": 0,
-        "reddit_score": 0,
-        "reddit_comments": 0,
-        "reddit_posts": 0,
-        "bsky_engagement": 0,
-        "bsky_posts": 0
-      },
-      "links": {
-        "hf": "https://huggingface.co/papers/2612.34628"
-      },
-      "score": 3.9356
-    },
-    {
-      "id": "2612.38897",
-      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-      "authors": [
-        "Yin Xie",
-        "Yunyao Yan",
-        "Weisong Liu",
-        "Feilong Tang",
-        "Zijun Li",
-        "Kaicheng Yang",
-        "Yize Liu",
-        "Weiyang Jin",
-        "Xinjie Zhang",
-        "Xiaoyi Zhang",
-        "Xiangru Chen",
-        "Yifei Shen",
-        "Han Wang",
-        "Senqiao Yang",
-        "Ming Hu",
-        "Xiang An",
-        "Manyuan Zhang",
-        "Liangchen Liu",
-        "Ruqi Huang",
-        "Zheyu Yang",
-        "Zhangquan Chen",
-        "Yuwei Niu",
-        "Bin Qin",
-        "Zimin Ran",
-        "Sihan Xu",
-        "Zerui Chen",
-        "Xiuwei Zhao",
-        "Changrui Chen",
-        "Dehua Song",
-        "Keming Wu",
-        "De Song",
-        "Mengdi Xu",
-        "Zongyuan Ge",
-        "Ziwei Liu",
-        "Ziyong Feng",
-        "Jiankang Deng"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.38897",
-      "pdf_url": "https://arxiv.org/pdf/2612.38897",
-      "published": "2026-12-23T11:42:28Z",
-      "signals": {
-        "hf_upvotes": 32,
-        "hf_models": 2,
-        "hf_datasets": 1,
-        "hf_spaces": 2,
-        "gh_stars": 1338,
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hn_stories": 0,
-        "hn_mentions": 0,
-        "reddit_score": 0,
-        "reddit_comments": 0,
-        "reddit_posts": 0,
-        "bsky_engagement": 0,
-        "bsky_posts": 0
-      },
-      "links": {
-        "hf": "https://huggingface.co/papers/2612.38897",
-        "github": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5"
-      },
-      "score": 3.6249
+      "score": 4.1709
     },
     {
       "id": "2612.39625",
@@ -359,11 +258,11 @@
       "pdf_url": "https://arxiv.org/pdf/2612.39625",
       "published": "2026-12-23T17:59:36Z",
       "signals": {
-        "hf_upvotes": 58,
-        "hf_models": 4,
+        "hf_upvotes": 59,
+        "hf_models": 7,
         "hf_datasets": 0,
         "hf_spaces": 1,
-        "gh_stars": 92,
+        "gh_stars": 100,
         "hn_points": 0,
         "hn_comments": 0,
         "hn_stories": 0,
@@ -378,7 +277,73 @@
         "hf": "https://huggingface.co/papers/2612.39625",
         "github": "https://github.com/inclusionAI/Agent-Venus"
       },
-      "score": 3.4732
+      "score": 3.6837
+    },
+    {
+      "id": "2612.38897",
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "authors": [
+        "Yin Xie",
+        "Yunyao Yan",
+        "Weisong Liu",
+        "Feilong Tang",
+        "Zijun Li",
+        "Kaicheng Yang",
+        "Yize Liu",
+        "Weiyang Jin",
+        "Xinjie Zhang",
+        "Xiaoyi Zhang",
+        "Xiangru Chen",
+        "Yifei Shen",
+        "Han Wang",
+        "Senqiao Yang",
+        "Ming Hu",
+        "Xiang An",
+        "Manyuan Zhang",
+        "Liangchen Liu",
+        "Ruqi Huang",
+        "Zheyu Yang",
+        "Zhangquan Chen",
+        "Yuwei Niu",
+        "Bin Qin",
+        "Zimin Ran",
+        "Sihan Xu",
+        "Zerui Chen",
+        "Xiuwei Zhao",
+        "Changrui Chen",
+        "Dehua Song",
+        "Keming Wu",
+        "De Song",
+        "Mengdi Xu",
+        "Zongyuan Ge",
+        "Ziwei Liu",
+        "Ziyong Feng",
+        "Jiankang Deng"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38897",
+      "pdf_url": "https://arxiv.org/pdf/2612.38897",
+      "published": "2026-12-23T11:42:28Z",
+      "signals": {
+        "hf_upvotes": 33,
+        "hf_models": 2,
+        "hf_datasets": 1,
+        "hf_spaces": 2,
+        "gh_stars": 1344,
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hn_stories": 0,
+        "hn_mentions": 0,
+        "reddit_score": 0,
+        "reddit_comments": 0,
+        "reddit_posts": 0,
+        "bsky_engagement": 0,
+        "bsky_posts": 0
+      },
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.38897",
+        "github": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5"
+      },
+      "score": 3.6529
     },
     {
       "id": "2612.37744",
@@ -400,7 +365,7 @@
         "hf_models": 9,
         "hf_datasets": 0,
         "hf_spaces": 0,
-        "gh_stars": 58,
+        "gh_stars": 59,
         "hn_points": 0,
         "hn_comments": 0,
         "hn_stories": 0,
@@ -415,7 +380,7 @@
         "hf": "https://huggingface.co/papers/2612.37744",
         "github": "https://github.com/Transl9/Nested-MoE"
       },
-      "score": 3.386
+      "score": 3.3888
     },
     {
       "id": "2612.36899",
@@ -440,7 +405,7 @@
       "pdf_url": "https://arxiv.org/pdf/2612.36899",
       "published": "2026-12-22T12:15:49Z",
       "signals": {
-        "hf_upvotes": 100,
+        "hf_upvotes": 101,
         "hf_models": 0,
         "hf_datasets": 0,
         "hf_spaces": 0,
@@ -459,118 +424,7 @@
         "hf": "https://huggingface.co/papers/2612.36899",
         "github": "https://github.com/AMAP-ML/WorkX"
       },
-      "score": 3.3639
-    },
-    {
-      "id": "2612.35112",
-      "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-      "authors": [
-        "Huihui Xu",
-        "Lei Chen",
-        "Pengcheng Chen",
-        "Yirong Chen",
-        "Zhongxing Chen",
-        "Ziyang Chen",
-        "Ye Du",
-        "Qi Duan",
-        "Huachen Gao",
-        "Shujian Gao",
-        "Yun Gu",
-        "Xiaolong Hu",
-        "Jinhai Huang",
-        "Changkai Ji",
-        "Yuanfeng Ji",
-        "Mingyang Jiang",
-        "Jialu Li",
-        "Kexin Li",
-        "Tianbin Li",
-        "Wei Li",
-        "Xiaomeng Li",
-        "Buwen Liang",
-        "Cheng Liang",
-        "Wenjian Lin",
-        "Xinyao Liu",
-        "Sisuo Lyv",
-        "Chenglong Ma",
-        "Yuanpeng Nie",
-        "Rui Ning",
-        "Yifan Qi",
-        "Xiaoxiao Qin",
-        "Zhiwei Shang",
-        "Jie Shi",
-        "Shanshan Song",
-        "Bowen Tan",
-        "Cheng Tang",
-        "Wenhao Tang",
-        "Hongqiu Wang",
-        "Shujun Wang",
-        "Siqi Wang",
-        "Zheng Wang",
-        "Jinxuan Xiahou",
-        "Xiaobin Xu",
-        "Jiangtao Yan",
-        "Qiujuan Yan",
-        "Mei Yang",
-        "Guoli Zhao",
-        "Ziyan Huang",
-        "Junjun He",
-        "Yizhou Yu"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.35112",
-      "pdf_url": "https://arxiv.org/pdf/2612.35112",
-      "published": "2026-12-21T16:16:31Z",
-      "signals": {
-        "hf_upvotes": 71,
-        "hf_models": 0,
-        "hf_datasets": 1,
-        "hf_spaces": 0,
-        "gh_stars": 95,
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hn_stories": 0,
-        "hn_mentions": 0,
-        "reddit_score": 0,
-        "reddit_comments": 0,
-        "reddit_posts": 0,
-        "bsky_engagement": 0,
-        "bsky_posts": 0
-      },
-      "links": {
-        "hf": "https://huggingface.co/papers/2612.35112",
-        "github": "https://github.com/uni-medical/med-e1"
-      },
-      "score": 3.2434
-    },
-    {
-      "id": "2612.34550",
-      "title": "Ichnia: From General to Medical Deep Research",
-      "authors": [
-        "The Ichnia Project Team"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.34550",
-      "pdf_url": "https://arxiv.org/pdf/2612.34550",
-      "published": "2026-12-21T11:18:32Z",
-      "signals": {
-        "hf_upvotes": 53,
-        "hf_models": 1,
-        "hf_datasets": 1,
-        "hf_spaces": 0,
-        "gh_stars": 35,
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hn_stories": 0,
-        "hn_mentions": 0,
-        "reddit_score": 0,
-        "reddit_comments": 0,
-        "reddit_posts": 0,
-        "bsky_engagement": 0,
-        "bsky_posts": 0
-      },
-      "links": {
-        "hf": "https://huggingface.co/papers/2612.34550",
-        "github": "https://github.com/AQ-MedAI/Ichnia"
-      },
-      "score": 2.9568
+      "score": 3.3734
     },
     {
       "id": "2612.35428",
@@ -661,7 +515,7 @@
         "hf_models": 0,
         "hf_datasets": 0,
         "hf_spaces": 0,
-        "gh_stars": 45,
+        "gh_stars": 48,
         "hn_points": 2,
         "hn_comments": 1,
         "hn_stories": 1,
@@ -677,7 +531,7 @@
         "hn": "https://news.ycombinator.com/item?id=51073707",
         "github": "https://github.com/biuboomc/Multivac-RSI"
       },
-      "score": 2.7544
+      "score": 2.7638
     },
     {
       "id": "2612.35410",
@@ -695,7 +549,7 @@
         "hf_models": 0,
         "hf_datasets": 1,
         "hf_spaces": 0,
-        "gh_stars": 53,
+        "gh_stars": 54,
         "hn_points": 0,
         "hn_comments": 0,
         "hn_stories": 0,
@@ -710,7 +564,7 @@
         "hf": "https://huggingface.co/papers/2612.35410",
         "github": "https://github.com/LiixTT/BeyondDRC"
       },
-      "score": 2.5478
+      "score": 2.5507
     },
     {
       "id": "2612.36522",
@@ -736,7 +590,7 @@
         "hf_models": 18,
         "hf_datasets": 1,
         "hf_spaces": 0,
-        "gh_stars": 62,
+        "gh_stars": 63,
         "hn_points": 0,
         "hn_comments": 0,
         "hn_stories": 0,
@@ -751,84 +605,7 @@
         "hf": "https://huggingface.co/papers/2612.36522",
         "github": "https://github.com/aim-uofa/MOPD-Bench"
       },
-      "score": 2.5241
-    },
-    {
-      "id": "2612.35234",
-      "title": "Keep Moving, Robot",
-      "authors": [
-        "Shihua Zhang",
-        "Zhenxiong Tan",
-        "Shizun Wang",
-        "Qiuhong Shen",
-        "Xinchao Wang"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.35234",
-      "pdf_url": "https://arxiv.org/pdf/2612.35234",
-      "published": "2026-12-21T17:07:21Z",
-      "signals": {
-        "hf_upvotes": 38,
-        "hf_models": 0,
-        "hf_datasets": 0,
-        "hf_spaces": 0,
-        "gh_stars": 53,
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hn_stories": 0,
-        "hn_mentions": 0,
-        "reddit_score": 0,
-        "reddit_comments": 0,
-        "reddit_posts": 0,
-        "bsky_engagement": 0,
-        "bsky_posts": 0
-      },
-      "links": {
-        "hf": "https://huggingface.co/papers/2612.35234",
-        "github": "https://github.com/SuhZhang/AsyncRUA"
-      },
-      "score": 2.3686
-    },
-    {
-      "id": "2612.34691",
-      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
-      "authors": [
-        "Shuqi Lu",
-        "Hongwang Xiao",
-        "Hui Wang",
-        "Haotian Liu",
-        "Angxiao Yue",
-        "Chaofan Li",
-        "Si Cheng",
-        "Rong Liu",
-        "Minghui Jiang",
-        "Hongteng Xu",
-        "Qiwei Ye",
-        "Zheng Liu"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.34691",
-      "pdf_url": "https://arxiv.org/pdf/2612.34691",
-      "published": "2026-12-21T12:47:46Z",
-      "signals": {
-        "hf_upvotes": 33,
-        "hf_models": 0,
-        "hf_datasets": 1,
-        "hf_spaces": 0,
-        "gh_stars": 24,
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hn_stories": 0,
-        "hn_mentions": 0,
-        "reddit_score": 0,
-        "reddit_comments": 0,
-        "reddit_posts": 0,
-        "bsky_engagement": 0,
-        "bsky_posts": 0
-      },
-      "links": {
-        "hf": "https://huggingface.co/papers/2612.34691",
-        "github": "https://github.com/ShuqiLu/LiveGeneBench"
-      },
-      "score": 2.3485
+      "score": 2.5268
     },
     {
       "id": "2612.40502",
@@ -840,11 +617,11 @@
       "pdf_url": "https://arxiv.org/pdf/2612.40502",
       "published": "2026-12-24T07:40:39Z",
       "signals": {
-        "hf_upvotes": 14,
+        "hf_upvotes": 15,
         "hf_models": 3,
         "hf_datasets": 0,
         "hf_spaces": 0,
-        "gh_stars": 73,
+        "gh_stars": 86,
         "hn_points": 4,
         "hn_comments": 0,
         "hn_stories": 1,
@@ -860,7 +637,7 @@
         "hn": "https://news.ycombinator.com/item?id=51069012",
         "github": "https://github.com/hashgrid-labs/kvbits"
       },
-      "score": 2.3256
+      "score": 2.407
     },
     {
       "id": "2612.37602",
@@ -898,107 +675,6 @@
         "github": "https://github.com/AlienLab-Bench/AlienLab"
       },
       "score": 2.3156
-    },
-    {
-      "id": "2612.35146",
-      "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
-      "authors": [
-        "Chubin Zhang",
-        "Zhibin Wang",
-        "He Zhu",
-        "Xingrui Yu",
-        "Yikai Zhao",
-        "Yuhan Chen",
-        "Bo An",
-        "Lingkai Kong"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.35146",
-      "pdf_url": "https://arxiv.org/pdf/2612.35146",
-      "published": "2026-12-21T16:30:59Z",
-      "signals": {
-        "hf_upvotes": 16,
-        "hf_models": 3,
-        "hf_datasets": 3,
-        "hf_spaces": 0,
-        "gh_stars": 43,
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hn_stories": 0,
-        "hn_mentions": 0,
-        "reddit_score": 0,
-        "reddit_comments": 0,
-        "reddit_posts": 0,
-        "bsky_engagement": 0,
-        "bsky_posts": 0
-      },
-      "links": {
-        "hf": "https://huggingface.co/papers/2612.35146",
-        "github": "https://github.com/bennidict23/Datum-4B"
-      },
-      "score": 2.3144
-    },
-    {
-      "id": "2612.33947",
-      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
-      "authors": [
-        "Deyao Hong",
-        "Yixuan Shi",
-        "Yuchun Chen",
-        "Jiayi Jiang",
-        "Chengxing Xie",
-        "Wenyi Li",
-        "Zheng Jiang",
-        "Erle Zhu",
-        "Junxiao Yang",
-        "Bo Zhang",
-        "Mingyu Su",
-        "Mingju Gao",
-        "Yizhe Chi",
-        "Xiangyang Wang",
-        "Youjie Zheng",
-        "Kaicheng Yang",
-        "Tianwei Luo",
-        "Xinyu Liu",
-        "Hengchang Liu",
-        "Junhao Wang",
-        "Yuchen Fan",
-        "Bingxiang He",
-        "Cheng Qian",
-        "Shulin Tian",
-        "Sitian Tu",
-        "Haonian Ji",
-        "Huichi Zhou",
-        "Mengyue Yang",
-        "Lingrui Mei",
-        "Huaxiu Yao",
-        "Kaisen Yang",
-        "Calvin Xiao",
-        "Huan-ang Gao"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.33947",
-      "pdf_url": "https://arxiv.org/pdf/2612.33947",
-      "published": "2026-12-21T03:51:21Z",
-      "signals": {
-        "hf_upvotes": 20,
-        "hf_models": 0,
-        "hf_datasets": 2,
-        "hf_spaces": 0,
-        "gh_stars": 26,
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hn_stories": 0,
-        "hn_mentions": 0,
-        "reddit_score": 0,
-        "reddit_comments": 0,
-        "reddit_posts": 0,
-        "bsky_engagement": 0,
-        "bsky_posts": 0
-      },
-      "links": {
-        "hf": "https://huggingface.co/papers/2612.33947",
-        "github": "https://github.com/Einsia/ProgramBench-Pro"
-      },
-      "score": 2.0816
     },
     {
       "id": "2612.41368",
@@ -1061,7 +737,7 @@
         "hf_models": 0,
         "hf_datasets": 0,
         "hf_spaces": 0,
-        "gh_stars": 10,
+        "gh_stars": 13,
         "hn_points": 0,
         "hn_comments": 0,
         "hn_stories": 0,
@@ -1076,69 +752,7 @@
         "hf": "https://huggingface.co/papers/2612.38306",
         "github": "https://github.com/WURO-AI/WorldRUA"
       },
-      "score": 2.0288
-    },
-    {
-      "id": "2612.33998",
-      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "authors": [
-        "Runyang Xia",
-        "Ziyi Zhang",
-        "Zihan Zhang",
-        "Linan Yue",
-        "Huirui Xu",
-        "Can Xie",
-        "Yizhi Wang",
-        "Yichen Xiao",
-        "Weibo Gao",
-        "Qisheng Su",
-        "Dongnan Gui",
-        "Zubin Zheng",
-        "Chenlong Yin",
-        "Shijie Lian",
-        "Bin Yu",
-        "Yao Zhang",
-        "Haishan Liu",
-        "Junli Ren",
-        "Shuo Tao",
-        "Yun Lin",
-        "Qiuzhi Liu",
-        "Kai Hu",
-        "Zhirui Zhang",
-        "Shimin Di",
-        "Lei Feng",
-        "Dengbao Wang",
-        "Jingdong Wang",
-        "Kai Chen",
-        "Yichao Du",
-        "Shuo Ren",
-        "Jiajun Zhang",
-        "Min-Ling Zhang"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.33998",
-      "pdf_url": "https://arxiv.org/pdf/2612.33998",
-      "published": "2026-12-21T04:33:39Z",
-      "signals": {
-        "hf_upvotes": 27,
-        "hf_models": 0,
-        "hf_datasets": 0,
-        "hf_spaces": 0,
-        "gh_stars": 24,
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hn_stories": 0,
-        "hn_mentions": 0,
-        "reddit_score": 0,
-        "reddit_comments": 0,
-        "reddit_posts": 0,
-        "bsky_engagement": 0,
-        "bsky_posts": 0
-      },
-      "links": {
-        "hf": "https://huggingface.co/papers/2612.33998",
-        "github": "https://github.com/xiarunyang/awesome-Rua-Harness"
-      },
-      "score": 1.9739
+      "score": 2.0434
     },
     {
       "id": "2612.38977",
@@ -1161,7 +775,7 @@
         "hf_models": 21,
         "hf_datasets": 0,
         "hf_spaces": 1,
-        "gh_stars": 47,
+        "gh_stars": 53,
         "hn_points": 0,
         "hn_comments": 0,
         "hn_stories": 0,
@@ -1176,7 +790,7 @@
         "hf": "https://huggingface.co/papers/2612.38977",
         "github": "https://github.com/inclusionAI/Uni-merge"
       },
-      "score": 1.9702
+      "score": 1.9882
     },
     {
       "id": "2612.39200",
@@ -1203,7 +817,7 @@
         "hf_models": 0,
         "hf_datasets": 1,
         "hf_spaces": 0,
-        "gh_stars": 8,
+        "gh_stars": 9,
         "hn_points": 0,
         "hn_comments": 0,
         "hn_stories": 0,
@@ -1218,7 +832,79 @@
         "hf": "https://huggingface.co/papers/2612.39200",
         "github": "https://github.com/CostaliyA/See2Work"
       },
-      "score": 1.97
+      "score": 1.9752
+    },
+    {
+      "id": "2612.37610",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "authors": [
+        "Geyi Fan",
+        "Yuji Wang",
+        "Yi Su",
+        "Tong Zhang",
+        "Shilin Ma",
+        "Mu Lin",
+        "Peilang Zou",
+        "Yansong Tang"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.37610",
+      "pdf_url": "https://arxiv.org/pdf/2612.37610",
+      "published": "2026-12-22T18:05:51Z",
+      "signals": {
+        "hf_upvotes": 30,
+        "hf_models": 0,
+        "hf_datasets": 0,
+        "hf_spaces": 0,
+        "gh_stars": 0,
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hn_stories": 0,
+        "hn_mentions": 0,
+        "reddit_score": 0,
+        "reddit_comments": 0,
+        "reddit_posts": 0,
+        "bsky_engagement": 0,
+        "bsky_posts": 0
+      },
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.37610"
+      },
+      "score": 1.9459
+    },
+    {
+      "id": "2612.41432",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "authors": [
+        "Abdelrahman Elsayed",
+        "Ahmed Heakl",
+        "Abdelrahman Shaker",
+        "Fahad Khan",
+        "Salman Khan"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.41432",
+      "pdf_url": "https://arxiv.org/pdf/2612.41432",
+      "published": "2026-12-24T18:56:31Z",
+      "signals": {
+        "hf_upvotes": 11,
+        "hf_models": 1,
+        "hf_datasets": 0,
+        "hf_spaces": 0,
+        "gh_stars": 241,
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hn_stories": 0,
+        "hn_mentions": 0,
+        "reddit_score": 0,
+        "reddit_comments": 0,
+        "reddit_posts": 0,
+        "bsky_engagement": 0,
+        "bsky_posts": 0
+      },
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.41432",
+        "github": "https://github.com/mbzuai-oryx/LoopedWSP"
+      },
+      "score": 1.8943
     },
     {
       "id": "2612.35477",
@@ -1233,7 +919,7 @@
       "pdf_url": "https://arxiv.org/pdf/2612.35477",
       "published": "2026-12-21T18:50:11Z",
       "signals": {
-        "hf_upvotes": 20,
+        "hf_upvotes": 21,
         "hf_models": 1,
         "hf_datasets": 0,
         "hf_spaces": 0,
@@ -1252,27 +938,28 @@
         "hf": "https://huggingface.co/papers/2612.35477",
         "github": "https://github.com/ebartrum/syncstream"
       },
-      "score": 1.8515
+      "score": 1.8907
     },
     {
-      "id": "2612.41432",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "id": "2612.37545",
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
       "authors": [
-        "Abdelrahman Elsayed",
-        "Ahmed Heakl",
-        "Abdelrahman Shaker",
-        "Fahad Khan",
-        "Salman Khan"
+        "Andrea Miele",
+        "Riccardo Tripodi",
+        "Robin Faro",
+        "Kimon Protopapas",
+        "Aurelien Lucchi",
+        "Ilija Bogunovic"
       ],
-      "abs_url": "https://arxiv.org/abs/2612.41432",
-      "pdf_url": "https://arxiv.org/pdf/2612.41432",
-      "published": "2026-12-24T18:56:31Z",
+      "abs_url": "https://arxiv.org/abs/2612.37545",
+      "pdf_url": "https://arxiv.org/pdf/2612.37545",
+      "published": "2026-12-22T17:32:39Z",
       "signals": {
-        "hf_upvotes": 10,
-        "hf_models": 1,
-        "hf_datasets": 0,
+        "hf_upvotes": 9,
+        "hf_models": 3,
+        "hf_datasets": 2,
         "hf_spaces": 0,
-        "gh_stars": 228,
+        "gh_stars": 54,
         "hn_points": 0,
         "hn_comments": 0,
         "hn_stories": 0,
@@ -1284,10 +971,10 @@
         "bsky_posts": 0
       },
       "links": {
-        "hf": "https://huggingface.co/papers/2612.41432",
-        "github": "https://github.com/mbzuai-oryx/LoopedWSP"
+        "hf": "https://huggingface.co/papers/2612.37545",
+        "github": "https://github.com/Rhine-AI-Lab/basil"
       },
-      "score": 1.816
+      "score": 1.8757
     },
     {
       "id": "2612.38888",
@@ -1304,7 +991,7 @@
       "pdf_url": "https://arxiv.org/pdf/2612.38888",
       "published": "2026-12-23T11:36:55Z",
       "signals": {
-        "hf_upvotes": 24,
+        "hf_upvotes": 25,
         "hf_models": 0,
         "hf_datasets": 0,
         "hf_spaces": 0,
@@ -1323,7 +1010,7 @@
         "hf": "https://huggingface.co/papers/2612.38888",
         "github": "https://github.com/tdemin16/Measuring-Factual-Knowledge-Forgetting"
       },
-      "score": 1.7696
+      "score": 1.8035
     },
     {
       "id": "2612.38500",
@@ -1350,7 +1037,7 @@
         "hf_models": 0,
         "hf_datasets": 0,
         "hf_spaces": 0,
-        "gh_stars": 44,
+        "gh_stars": 49,
         "hn_points": 0,
         "hn_comments": 0,
         "hn_stories": 0,
@@ -1365,7 +1052,7 @@
         "hf": "https://huggingface.co/papers/2612.38500",
         "github": "https://github.com/HarlandZZC/Imagining"
       },
-      "score": 1.758
+      "score": 1.7735
     },
     {
       "id": "2612.38632",
@@ -1400,11 +1087,11 @@
       "pdf_url": "https://arxiv.org/pdf/2612.38632",
       "published": "2026-12-23T09:01:44Z",
       "signals": {
-        "hf_upvotes": 10,
+        "hf_upvotes": 11,
         "hf_models": 1,
         "hf_datasets": 0,
         "hf_spaces": 0,
-        "gh_stars": 133,
+        "gh_stars": 138,
         "hn_points": 0,
         "hn_comments": 0,
         "hn_stories": 0,
@@ -1419,7 +1106,7 @@
         "hf": "https://huggingface.co/papers/2612.38632",
         "github": "https://github.com/facebookresearch/memor"
       },
-      "score": 1.6906
+      "score": 1.7632
     },
     {
       "id": "2612.41454",
@@ -1459,6 +1146,47 @@
         "github": "https://github.com/iPPLab/WAM-vs-VLA"
       },
       "score": 1.69
+    },
+    {
+      "id": "2612.41057",
+      "title": "Nesterov Policy Optimization",
+      "authors": [
+        "Yuzhong Zhao",
+        "Lingjie Jiang",
+        "Yilin Jia",
+        "Xun Wu",
+        "Daixuan Cheng",
+        "Tengchao Lv",
+        "Zhiliang Peng",
+        "Shaohan Huang",
+        "Li Dong",
+        "Lei Cui",
+        "Furu Wei"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.41057",
+      "pdf_url": "https://arxiv.org/pdf/2612.41057",
+      "published": "2026-12-24T14:32:00Z",
+      "signals": {
+        "hf_upvotes": 15,
+        "hf_models": 1,
+        "hf_datasets": 0,
+        "hf_spaces": 0,
+        "gh_stars": 18,
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hn_stories": 0,
+        "hn_mentions": 0,
+        "reddit_score": 0,
+        "reddit_comments": 0,
+        "reddit_posts": 0,
+        "bsky_engagement": 0,
+        "bsky_posts": 0
+      },
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.41057",
+        "github": "https://github.com/callsys/NPO"
+      },
+      "score": 1.6813
     },
     {
       "id": "2612.41332",
@@ -1501,30 +1229,23 @@
       "score": 1.6444
     },
     {
-      "id": "2612.41057",
-      "title": "Nesterov Policy Optimization",
+      "id": "2612.38570",
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
       "authors": [
-        "Yuzhong Zhao",
-        "Lingjie Jiang",
-        "Yilin Jia",
-        "Xun Wu",
-        "Daixuan Cheng",
-        "Tengchao Lv",
-        "Zhiliang Peng",
-        "Shaohan Huang",
-        "Li Dong",
-        "Lei Cui",
-        "Furu Wei"
+        "Tianyi Tang",
+        "Yuyang Li",
+        "Jie-Jing Shao",
+        "Haiyan Yin"
       ],
-      "abs_url": "https://arxiv.org/abs/2612.41057",
-      "pdf_url": "https://arxiv.org/pdf/2612.41057",
-      "published": "2026-12-24T14:32:00Z",
+      "abs_url": "https://arxiv.org/abs/2612.38570",
+      "pdf_url": "https://arxiv.org/pdf/2612.38570",
+      "published": "2026-12-23T08:30:55Z",
       "signals": {
-        "hf_upvotes": 14,
-        "hf_models": 1,
+        "hf_upvotes": 19,
+        "hf_models": 0,
         "hf_datasets": 0,
         "hf_spaces": 0,
-        "gh_stars": 14,
+        "gh_stars": 9,
         "hn_points": 0,
         "hn_comments": 0,
         "hn_stories": 0,
@@ -1536,10 +1257,10 @@
         "bsky_posts": 0
       },
       "links": {
-        "hf": "https://huggingface.co/papers/2612.41057",
-        "github": "https://github.com/callsys/NPO"
+        "hf": "https://huggingface.co/papers/2612.38570",
+        "github": "https://github.com/MemoryAsProgram/MemAP-code"
       },
-      "score": 1.6118
+      "score": 1.6183
     },
     {
       "id": "2612.36623",
@@ -1607,55 +1328,6 @@
       "score": 1.5399
     },
     {
-      "id": "2612.34082",
-      "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
-      "authors": [
-        "Xuanhe Zhou",
-        "Tianjie Hu",
-        "Xusheng Xu",
-        "Xiaoxiao Hu",
-        "Yukai Wu",
-        "Ding Wang",
-        "Buke Hu",
-        "Hongxu Liu",
-        "Jianqiao Deng",
-        "Hongtao Xue",
-        "Runqing Zhang",
-        "Zhixin Cui",
-        "Mingyu Gao",
-        "Nuozhou Fang",
-        "Shixuan Zhu",
-        "Jiaxin Tian",
-        "Fan Wu",
-        "Hongbin Liu",
-        "Zhenghao Fang",
-        "Gui-Lu Long"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.34082",
-      "pdf_url": "https://arxiv.org/pdf/2612.34082",
-      "published": "2026-12-21T05:55:52Z",
-      "signals": {
-        "hf_upvotes": 14,
-        "hf_models": 0,
-        "hf_datasets": 1,
-        "hf_spaces": 0,
-        "gh_stars": 0,
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hn_stories": 0,
-        "hn_mentions": 0,
-        "reddit_score": 0,
-        "reddit_comments": 0,
-        "reddit_posts": 0,
-        "bsky_engagement": 0,
-        "bsky_posts": 0
-      },
-      "links": {
-        "hf": "https://huggingface.co/papers/2612.34082"
-      },
-      "score": 1.5377
-    },
-    {
       "id": "2612.39025",
       "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
       "authors": [
@@ -1698,23 +1370,32 @@
       "score": 1.4633
     },
     {
-      "id": "2612.38570",
-      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "id": "2612.41334",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
       "authors": [
-        "Tianyi Tang",
-        "Yuyang Li",
-        "Jie-Jing Shao",
-        "Haiyan Yin"
+        "Xinyuan Xie",
+        "Zheng Yu",
+        "Ruijie Zhang",
+        "Yibo Feng",
+        "Peizheng Yuan",
+        "Yexing Zhang",
+        "Xinfei Deng",
+        "Shuncai Wang",
+        "Liang Zhang",
+        "Tian Ding",
+        "Xiang Li",
+        "Bingyi Jing",
+        "Benyou Wang"
       ],
-      "abs_url": "https://arxiv.org/abs/2612.38570",
-      "pdf_url": "https://arxiv.org/pdf/2612.38570",
-      "published": "2026-12-23T08:30:55Z",
+      "abs_url": "https://arxiv.org/abs/2612.41334",
+      "pdf_url": "https://arxiv.org/pdf/2612.41334",
+      "published": "2026-12-24T17:56:57Z",
       "signals": {
         "hf_upvotes": 14,
         "hf_models": 0,
         "hf_datasets": 0,
         "hf_spaces": 0,
-        "gh_stars": 9,
+        "gh_stars": 18,
         "hn_points": 0,
         "hn_comments": 0,
         "hn_stories": 0,
@@ -1726,10 +1407,10 @@
         "bsky_posts": 0
       },
       "links": {
-        "hf": "https://huggingface.co/papers/2612.38570",
-        "github": "https://github.com/MemoryAsProgram/MemAP-code"
+        "hf": "https://huggingface.co/papers/2612.41334",
+        "github": "https://github.com/FreedomIntelligence/NumericBridge"
       },
-      "score": 1.3847
+      "score": 1.4272
     },
     {
       "id": "2612.35519",
@@ -1767,6 +1448,40 @@
         "hf": "https://huggingface.co/papers/2612.35519"
       },
       "score": 1.335
+    },
+    {
+      "id": "2612.39241",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "authors": [
+        "Debangshu Banerjee",
+        "Hrishi Sunder",
+        "Changming Xu",
+        "Gagandeep Singh"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.39241",
+      "pdf_url": "https://arxiv.org/pdf/2612.39241",
+      "published": "2026-12-23T14:50:35Z",
+      "signals": {
+        "hf_upvotes": 13,
+        "hf_models": 0,
+        "hf_datasets": 0,
+        "hf_spaces": 0,
+        "gh_stars": 5,
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hn_stories": 0,
+        "hn_mentions": 0,
+        "reddit_score": 0,
+        "reddit_comments": 0,
+        "reddit_posts": 0,
+        "bsky_engagement": 0,
+        "bsky_posts": 0
+      },
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.39241",
+        "github": "https://github.com/uiuc-focal-lab/steergen"
+      },
+      "score": 1.3095
     },
     {
       "id": "2612.38982",
@@ -1836,75 +1551,6 @@
         "hf": "https://huggingface.co/papers/2612.40097"
       },
       "score": 1.2809
-    },
-    {
-      "id": "2612.35160",
-      "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
-      "authors": [
-        "Zhixin Cai",
-        "Zhangchi Feng",
-        "Yangyifei Luo",
-        "Yaowei Zheng",
-        "Shiqi Gao",
-        "Wenge Rong",
-        "Jianxin Li",
-        "Richong Zhang"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.35160",
-      "pdf_url": "https://arxiv.org/pdf/2612.35160",
-      "published": "2026-12-21T16:35:26Z",
-      "signals": {
-        "hf_upvotes": 9,
-        "hf_models": 0,
-        "hf_datasets": 1,
-        "hf_spaces": 0,
-        "gh_stars": 6,
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hn_stories": 0,
-        "hn_mentions": 0,
-        "reddit_score": 0,
-        "reddit_comments": 0,
-        "reddit_posts": 0,
-        "bsky_engagement": 0,
-        "bsky_posts": 0
-      },
-      "links": {
-        "hf": "https://huggingface.co/papers/2612.35160",
-        "github": "https://github.com/SpeedAI-Lab/SciDet-Bench"
-      },
-      "score": 1.2664
-    },
-    {
-      "id": "2612.35187",
-      "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
-      "authors": [
-        "John T. Halloran"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.35187",
-      "pdf_url": "https://arxiv.org/pdf/2612.35187",
-      "published": "2026-12-21T16:46:07Z",
-      "signals": {
-        "hf_upvotes": 6,
-        "hf_models": 3,
-        "hf_datasets": 0,
-        "hf_spaces": 0,
-        "gh_stars": 2,
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hn_stories": 0,
-        "hn_mentions": 0,
-        "reddit_score": 0,
-        "reddit_comments": 0,
-        "reddit_posts": 0,
-        "bsky_engagement": 0,
-        "bsky_posts": 0
-      },
-      "links": {
-        "hf": "https://huggingface.co/papers/2612.35187",
-        "github": "https://github.com/johnhalloran321/sand-steer"
-      },
-      "score": 1.2584
     },
     {
       "id": "2612.39741",
@@ -1982,6 +1628,39 @@
         "github": "https://github.com/tim-siu/cdup"
       },
       "score": 1.0986
+    },
+    {
+      "id": "2612.40074",
+      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+      "authors": [
+        "Keuntae Kim",
+        "Beomseok Lee",
+        "Yong Suk Choi"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.40074",
+      "pdf_url": "https://arxiv.org/pdf/2612.40074",
+      "published": "2026-12-23T23:19:35Z",
+      "signals": {
+        "hf_upvotes": 9,
+        "hf_models": 0,
+        "hf_datasets": 0,
+        "hf_spaces": 0,
+        "gh_stars": 1,
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hn_stories": 0,
+        "hn_mentions": 0,
+        "reddit_score": 0,
+        "reddit_comments": 0,
+        "reddit_posts": 0,
+        "bsky_engagement": 0,
+        "bsky_posts": 0
+      },
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.40074",
+        "github": "https://github.com/kkt94/trait-meaning"
+      },
+      "score": 1.0356
     },
     {
       "id": "2612.40749",
@@ -2125,64 +1804,23 @@
       "score": 0.9076
     },
     {
-      "id": "2612.34255",
-      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+      "id": "2612.37223",
+      "title": "Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition",
       "authors": [
-        "Lai Wei",
-        "Yatai Li",
-        "Junhao Zhou",
-        "Xing Wang",
-        "Jin Wang",
-        "Xiaoyu Chen",
-        "Xuerui Qiu",
-        "Xiangyu Zou",
-        "Jun Lan",
-        "Huijia Zhu",
-        "Weiqiang Wang",
-        "Yue Wang",
-        "Linghe Kong",
-        "Weiran Huang"
+        "Marco Cipriano",
+        "Hannah Gao",
+        "Idan Shenfeld",
+        "Gerard de Melo",
+        "Antonio Torralba",
+        "Yael Vinker"
       ],
-      "abs_url": "https://arxiv.org/abs/2612.34255",
-      "pdf_url": "https://arxiv.org/pdf/2612.34255",
-      "published": "2026-12-21T08:11:29Z",
+      "abs_url": "https://arxiv.org/abs/2612.37223",
+      "pdf_url": "https://arxiv.org/pdf/2612.37223",
+      "published": "2026-12-22T14:57:16Z",
       "signals": {
         "hf_upvotes": 5,
         "hf_models": 0,
         "hf_datasets": 1,
-        "hf_spaces": 0,
-        "gh_stars": 1,
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hn_stories": 0,
-        "hn_mentions": 0,
-        "reddit_score": 0,
-        "reddit_comments": 0,
-        "reddit_posts": 0,
-        "bsky_engagement": 0,
-        "bsky_posts": 0
-      },
-      "links": {
-        "hf": "https://huggingface.co/papers/2612.34255",
-        "github": "https://github.com/Zed-deZ/VS-Code-Bench"
-      },
-      "score": 0.9018
-    },
-    {
-      "id": "2612.35352",
-      "title": "RoboVIF: Do Robots Follow What They Are Shown?",
-      "authors": [
-        "Yuyang Liu",
-        "Xueguang Lyu",
-        "Yang Gao"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.35352",
-      "pdf_url": "https://arxiv.org/pdf/2612.35352",
-      "published": "2026-12-21T17:58:04Z",
-      "signals": {
-        "hf_upvotes": 0,
-        "hf_models": 0,
-        "hf_datasets": 22,
         "hf_spaces": 0,
         "gh_stars": 0,
         "hn_points": 0,
@@ -2197,6 +1835,256 @@
       },
       "links": {},
       "score": 0.8959
+    },
+    {
+      "id": "2612.35911",
+      "title": "Villanova2: Building Competitive Open LLMs for Five European Languages",
+      "authors": [
+        "Stefano Simonazzi",
+        "Luca Tedeschini",
+        "Kamyar Zeinalipour",
+        "Giuseppe Curci",
+        "Matteo Gabburo",
+        "Daniela Baiamonte",
+        "Anna Murolo",
+        "Caterina Zapparoli",
+        "Elena Fano",
+        "Elisavet Soumaka",
+        "Fabrizio Esposito",
+        "Giovanni Maggiali",
+        "Lydia Stoyanova",
+        "Manuel Garcia Arriola",
+        "Mirko Bagni",
+        "Nataliia Kalugina",
+        "Raffaella Tornincasa",
+        "Samantha Scorpioni",
+        "Sean Cesare Lazzeri",
+        "Silvia Arruzzolo",
+        "Silvia Gardini",
+        "Simona Bisi",
+        "Stefania Caprara",
+        "Stefania Gentile",
+        "Veronica Di Marco",
+        "Veronica Villa",
+        "Andrea Zugarini"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.35911",
+      "pdf_url": "https://arxiv.org/pdf/2612.35911",
+      "published": "2026-12-21T21:57:47Z",
+      "signals": {
+        "hf_upvotes": 0,
+        "hf_models": 10,
+        "hf_datasets": 0,
+        "hf_spaces": 0,
+        "gh_stars": 0,
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hn_stories": 0,
+        "hn_mentions": 0,
+        "reddit_score": 0,
+        "reddit_comments": 0,
+        "reddit_posts": 0,
+        "bsky_engagement": 0,
+        "bsky_posts": 0
+      },
+      "links": {},
+      "score": 0.8959
+    },
+    {
+      "id": "2612.39131",
+      "title": "ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model",
+      "authors": [
+        "Sait Furkan Teke"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.39131",
+      "pdf_url": "https://arxiv.org/pdf/2612.39131",
+      "published": "2026-12-23T13:53:24Z",
+      "signals": {
+        "hf_upvotes": 1,
+        "hf_models": 6,
+        "hf_datasets": 0,
+        "hf_spaces": 0,
+        "gh_stars": 0,
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hn_stories": 0,
+        "hn_mentions": 0,
+        "reddit_score": 0,
+        "reddit_comments": 0,
+        "reddit_posts": 0,
+        "bsky_engagement": 0,
+        "bsky_posts": 0
+      },
+      "links": {},
+      "score": 0.8755
+    },
+    {
+      "id": "2612.38228",
+      "title": "Gated and Higher-Rank Delta Learning",
+      "authors": [
+        "Steve Ta",
+        "Yifan Zhang",
+        "Shuzhen Li",
+        "Jianyi Zhang",
+        "Hossein Valavi"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38228",
+      "pdf_url": "https://arxiv.org/pdf/2612.38228",
+      "published": "2026-12-23T03:16:45Z",
+      "signals": {
+        "hf_upvotes": 6,
+        "hf_models": 0,
+        "hf_datasets": 0,
+        "hf_spaces": 0,
+        "gh_stars": 8,
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hn_stories": 0,
+        "hn_mentions": 0,
+        "reddit_score": 0,
+        "reddit_comments": 0,
+        "reddit_posts": 0,
+        "bsky_engagement": 0,
+        "bsky_posts": 0
+      },
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.38228",
+        "github": "https://github.com/nanogptpro/nanogptpro"
+      },
+      "score": 0.833
+    },
+    {
+      "id": "2612.38635",
+      "title": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
+      "authors": [
+        "Junyi Shu",
+        "Chenrui Wang",
+        "Jiayuan Ma",
+        "Yuqi Lu",
+        "Yongheng Liu",
+        "Jing Li"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.38635",
+      "pdf_url": "https://arxiv.org/pdf/2612.38635",
+      "published": "2026-12-23T09:05:15Z",
+      "signals": {
+        "hf_upvotes": 0,
+        "hf_models": 5,
+        "hf_datasets": 3,
+        "hf_spaces": 0,
+        "gh_stars": 0,
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hn_stories": 0,
+        "hn_mentions": 0,
+        "reddit_score": 0,
+        "reddit_comments": 0,
+        "reddit_posts": 0,
+        "bsky_engagement": 0,
+        "bsky_posts": 0
+      },
+      "links": {},
+      "score": 0.8047
+    },
+    {
+      "id": "2612.35476",
+      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+      "authors": [
+        "Baiyang Dai",
+        "Yuanda Xu"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.35476",
+      "pdf_url": "https://arxiv.org/pdf/2612.35476",
+      "published": "2026-12-21T18:49:51Z",
+      "signals": {
+        "hf_upvotes": 6,
+        "hf_models": 0,
+        "hf_datasets": 0,
+        "hf_spaces": 0,
+        "gh_stars": 0,
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hn_stories": 0,
+        "hn_mentions": 0,
+        "reddit_score": 0,
+        "reddit_comments": 0,
+        "reddit_posts": 0,
+        "bsky_engagement": 0,
+        "bsky_posts": 0
+      },
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.35476"
+      },
+      "score": 0.7885
+    },
+    {
+      "id": "2612.37946",
+      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+      "authors": [
+        "Marlena Fl\u00fch",
+        "Tolga Erd\u00f6nmez",
+        "Johannes Lohm\u00f6ller",
+        "Soo-Yon Kim",
+        "Sandra Geisler",
+        "Daniel Truhn",
+        "Klaus Wehrle",
+        "Jan Pennekamp"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.37946",
+      "pdf_url": "https://arxiv.org/pdf/2612.37946",
+      "published": "2026-12-22T21:24:51Z",
+      "signals": {
+        "hf_upvotes": 6,
+        "hf_models": 0,
+        "hf_datasets": 0,
+        "hf_spaces": 0,
+        "gh_stars": 0,
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hn_stories": 0,
+        "hn_mentions": 0,
+        "reddit_score": 0,
+        "reddit_comments": 0,
+        "reddit_posts": 0,
+        "bsky_engagement": 0,
+        "bsky_posts": 0
+      },
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.37946"
+      },
+      "score": 0.7885
+    },
+    {
+      "id": "2612.39633",
+      "title": "The Geometry of Action-Induced Change in World Models",
+      "authors": [
+        "Yupu Yao",
+        "Lu Cheng"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.39633",
+      "pdf_url": "https://arxiv.org/pdf/2612.39633",
+      "published": "2026-12-23T18:02:25Z",
+      "signals": {
+        "hf_upvotes": 1,
+        "hf_models": 4,
+        "hf_datasets": 0,
+        "hf_spaces": 0,
+        "gh_stars": 2,
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hn_stories": 0,
+        "hn_mentions": 0,
+        "reddit_score": 0,
+        "reddit_comments": 0,
+        "reddit_posts": 0,
+        "bsky_engagement": 0,
+        "bsky_posts": 0
+      },
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.39633",
+        "github": "https://github.com/yupuyao/l2wm"
+      },
+      "score": 0.7434
     }
   ]
 }
